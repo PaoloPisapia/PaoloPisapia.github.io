@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paolo Pisapia · Statistical Physics</title>
+  <meta name="description" content="Paolo Pisapia, PhD candidate in statistical physics at LPENS, École Normale Supérieure, Paris. Field theories and renormalization for Laplacian growth and diffusion-limited aggregation.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply a saved dark-mode choice before the page paints (light is the default).
+    if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark";
+  </script>
+</head>
+<body>
+
+<header class="masthead">
+  <nav class="masthead-inner" aria-label="Sections">
+    <a class="brand" href="#top">Paolo Pisapia</a>
+    <ul>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#schools">Schools</a></li>
+      <li><a href="#beyond">Beyond physics</a></li>
+      <li><button class="theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Light / dark theme">
+        <i class="fas fa-moon"></i><i class="fas fa-sun"></i></button></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="container" id="top">
+
+  <aside class="sidebar">
+    <img class="avatar" src="assets/photo-round.jpg" alt="Portrait of Paolo Pisapia" width="480" height="480">
+    <div class="identity">
+      <p class="name">Paolo Pisapia</p>
+      <p>PhD candidate<br>in Statistical Physics</p>
+    </div>
+    <ul class="contact">
+      <li><i class="fas fa-map-marker-alt fa-fw"></i> Paris, France</li>
+      <li><i class="far fa-building fa-fw"></i> <a href="https://www.lpens.ens.psl.eu/">LPENS, ENS</a></li>
+      <li><i class="fas fa-envelope fa-fw"></i>
+        <!-- Shown correctly but stored reversed, so copying or scraping gives a scrambled address;
+             the click handler below rebuilds the real address. -->
+        <a class="email" href="#" data-r="rf.sne.syhp@aipasip.oloap"><span class="rtl">rf.sne.syhp@aipasip.oloap</span></a></li>
+      <li><i class="fas fa-file-pdf fa-fw"></i> <a href="assets/Pisapia_Paolo_CV.pdf">CV</a></li>
+      <li><i class="ai ai-orcid fa-fw"></i> <a href="https://orcid.org/0009-0002-0411-3697">ORCID</a></li>
+      <li><i class="ai ai-arxiv fa-fw"></i> <a href="https://arxiv.org/search/?query=Pisapia%2C+P&amp;searchtype=author">arXiv</a></li>
+      <li><i class="fab fa-github fa-fw"></i> <a href="https://github.com/PaoloPisapia">GitHub</a></li>
+      <!-- <li><i class="ai ai-google-scholar fa-fw"></i> <a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a></li> -->
+      <li><i class="fab fa-linkedin fa-fw"></i> <a href="https://www.linkedin.com/in/paolo-pisapia/">LinkedIn</a></li>
+    </ul>
+  </aside>
+
+  <main class="content">
+
+    <section id="about">
+      <h2>About me</h2>
+      <ul>
+        <li>I am a final-year PhD student at the
+          <a href="https://www.lpens.ens.psl.eu/">Laboratoire de Physique de l'École Normale Supérieure</a> (LPENS)
+          in Paris, working with <a href="https://www.phys.ens.psl.eu/~wiese/">Kay Wiese</a>.</li>
+        <li>I study complex stochastic systems with statistical field theory and renormalization,
+          and I design and run numerical experiments, in C++ on HPC clusters, to validate my predictions.</li>
+        <li>What I enjoy most is reaching an analytical result and understanding the physics behind the equations,
+          and I am always eager to learn something new along the way.</li>
+        <li>I expect to defend my PhD in fall 2027.</li>
+      </ul>
+    </section>
+
+    <section id="research">
+      <h2>Research</h2>
+      <figure class="dla">
+        <video src="assets/dla.mp4" poster="assets/dla-poster.png" autoplay muted loop playsinline
+               aria-label="Animation of a diffusion-limited aggregation cluster growing"></video>
+        <figcaption>A DLA cluster growing particle by particle. Color shows arrival time, from red (first) to blue (last).</figcaption>
+      </figure>
+      <p><strong>Laplacian growth.</strong> Many patterns in nature grow by adding material where a diffusing
+        field is strongest: electrodeposits, mineral dendrites, viscous fingers, dielectric breakdown.
+        The simplest model of this is <em>diffusion-limited aggregation</em> (DLA), where random walkers
+        arrive one at a time and stick to a growing cluster. The result is a branched fractal whose
+        dimension is known very precisely from simulations, but has resisted an analytic derivation for decades.</p>
+      <p>In my PhD I build <em>exact</em> microscopic field theories for Laplacian growth, and use renormalization
+        to predict the large-scale properties of the growth, such as fractal dimensions. I test the predictions against
+        large-scale simulations of the growth process.</p>
+      <p class="muted">Keywords: non-equilibrium statistical physics · stochastic processes · statistical field theory ·
+        renormalization · fractal growth · numerical simulations</p>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <ol class="pubs">
+        <li>
+          <strong>P. Pisapia</strong>, <a href="https://assafshap.github.io/">A. Shapira</a>, and <a href="https://www.phys.ens.psl.eu/~wiese/">K. J. Wiese</a>,
+          <em>Field theories for Laplacian growth</em>,
+          Nuclear Physics B <strong>1034</strong>, 117708 (2027).
+          <span class="pub-links">
+            <a href="https://doi.org/10.1016/j.nuclphysb.2026.117708">journal</a>
+            <a href="https://arxiv.org/abs/2606.27263">arXiv:2606.27263</a>
+          </span>
+        </li>
+      </ol>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching &amp; supervision</h2>
+      <ul>
+        <li><strong>Supervision</strong>, LPENS: an undergraduate internship project on mean-field diffusion-limited aggregation and its simulation.</li>
+        <li><strong>Teaching assistant</strong>, University of Turin, 2023: <em>Mathematical Methods of Classical Mechanics</em>.</li>
+        <li><strong>Volunteer teacher</strong>, <em>STart STem</em> program, Turin, 2023–2024
+          (STart STem 2023/2024 award, Fondazione S.I.A.).</li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="entry"><span class="when">2024–2027</span><span>PhD in Statistical Physics, École Normale Supérieure, Paris</span></div>
+      <div class="entry"><span class="when">2022–2024</span><span>MSc in Theoretical Physics, University of Turin, <em>cum laude</em> with honors.
+        Thesis: <em>Multiple Conformal Interfaces in 2D Conformal Field Theories</em></span></div>
+      <div class="entry"><span class="when">2019–2022</span><span>BSc in Physics, University of Turin, <em>cum laude</em>
+        (Erasmus+ exchange at the University of Geneva, 2021–2022)</span></div>
+    </section>
+
+    <section id="schools">
+      <h2>Schools &amp; training</h2>
+      <div class="entry"><span class="when">Oct 2026</span><span><a href="https://julia4hpc.sciencesconf.org/?lang=fr">Julia4HPC</a>:
+        training in the Julia language for high-performance computing, Groupe Calcul (CNRS)</span></div>
+      <div class="entry"><span class="when">Feb 2026</span><span><a href="https://agenda.infn.it/event/50555/overview">SFT 2026: Lectures on Statistical Field Theories</a>,
+        winter school, Galileo Galilei Institute (INFN), Florence</span></div>
+      <div class="entry"><span class="when">Jun–Jul 2025</span><span><a href="https://www.ihes.fr/en/2025-ihes-summer-school-statistical-aspects-of-nonlinear-physics/">IHES Summer School: Statistical Aspects of Nonlinear Physics</a>,
+        Institut des Hautes Études Scientifiques, Bures-sur-Yvette</span></div>
+      <div class="entry"><span class="when">2024–2025</span><span>Postdocs to Innovators (p2i), online course developed with the University of Cambridge</span></div>
+    </section>
+
+    <section id="beyond">
+      <h2>Beyond physics</h2>
+      <ul>
+        <li><strong>President of ŒNS</strong>, the ENS wine club (since 2026). With the ENS team I take part in
+          blind-tasting competitions between the French <em>grandes écoles</em>, and we won <strong>second place</strong>
+          in the international competition organized by the Champagne house Pol Roger in Épernay.</li>
+        <li><strong>Competitions</strong>: national finalist in the team competition of the Italian Mathematical Olympiad (2017, and 2019 as team captain),
+          qualified for the PLANCKS 2024 finals in Dublin, and chess tournaments.</li>
+        <li><strong>Community</strong>: alumnus of Collegio Einaudi, a college of merit in Turin, and collaborator
+          for incoming and outgoing exchange students at the University of Turin.</li>
+        <li><strong>Hobbies</strong>: I pick up new passions often. Lately: cooking and bread making,
+          blind wine tasting, chess, following financial markets, and, for as long as I can remember,
+          trading card games (Magic, Yu-Gi-Oh!, Pokémon, Hearthstone) and video games.</li>
+      </ul>
+      <p class="muted">Languages: Italian (native), English, French.</p>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <p>© Paolo Pisapia · Last updated December 2026</p>
+</footer>
+
+<script>
+  // Rebuild the real address only when clicked, so it never appears in plain text in the page.
+  document.querySelectorAll("a.email").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      e.preventDefault();
+      window.location.href = "mailto:" + a.dataset.r.split("").reverse().join("");
+    });
+  });
+
+  // Open links that leave the site (and the CV PDF) in a new tab; in-page links stay in place.
+  document.querySelectorAll('a[href^="http"], a[href$=".pdf"]').forEach(function (a) {
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+  });
+
+  // Light/dark toggle, remembered across visits.
+  document.querySelector(".theme-toggle").addEventListener("click", function () {
+    var root = document.documentElement;
+    var dark = root.dataset.theme !== "dark";
+    if (dark) root.dataset.theme = "dark"; else delete root.dataset.theme;
+    localStorage.setItem("theme", dark ? "dark" : "light");
+  });
+</script>
+
+</body>
+</html>
