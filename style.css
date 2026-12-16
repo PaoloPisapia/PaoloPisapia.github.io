@@ -6,7 +6,9 @@
 
 :root {
   --bg: #ffffff;
-  --bar: #f8f8f8;
+  --bar: #7a1a28;          /* wine-red top bar */
+  --bar-text: #f6e9eb;
+  --bar-muted: #e3c3c8;
   --text: #2b2b2b;
   --muted: #666;
   --accent: #8a1c2b;       /* deep wine red */
@@ -18,7 +20,9 @@
 /* Light is the default; the toggle in the top bar sets data-theme="dark" on <html>. */
 :root[data-theme="dark"] {
   --bg: #16181c;
-  --bar: #1d2026;
+  --bar: #3d1219;
+  --bar-text: #f6e9eb;
+  --bar-muted: #d9b3b9;
   --text: #e6e6e6;
   --muted: #9aa1ab;
   --accent: #e0848f;
@@ -27,11 +31,11 @@
 }
 
 .theme-toggle {
-  background: none; border: 1px solid var(--rule); border-radius: 999px;
-  color: var(--muted); cursor: pointer;
+  background: none; border: 1px solid var(--bar-muted); border-radius: 999px;
+  color: var(--bar-muted); cursor: pointer;
   width: 34px; height: 34px; font-size: 0.95rem; flex-shrink: 0;
 }
-.theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
+.theme-toggle:hover { color: var(--bar-text); border-color: var(--bar-text); }
 .theme-toggle .fa-sun { display: none; }
 :root[data-theme="dark"] .theme-toggle .fa-sun { display: inline; }
 :root[data-theme="dark"] .theme-toggle .fa-moon { display: none; }
@@ -56,16 +60,16 @@ a:hover { text-decoration: underline; }
 .masthead {
   position: sticky; top: 0; z-index: 10;
   background: var(--bar);
-  border-bottom: 1px solid var(--rule);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
 }
 .masthead-inner {
   max-width: 1100px; margin: 0 auto; padding: 14px 24px;
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
 }
-.masthead .brand { font-weight: bold; font-size: 1.25rem; color: var(--accent); }
+.masthead .brand { font-weight: bold; font-size: 1.25rem; color: var(--bar-text); }
 .masthead ul { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 22px; margin: 0; padding: 0; list-style: none; }
-.masthead ul a { color: var(--muted); }
-.masthead ul a:hover { color: var(--accent); text-decoration: none; }
+.masthead ul a { color: var(--bar-muted); }
+.masthead ul a:hover { color: var(--bar-text); text-decoration: underline; }
 
 /* ---------- two columns ---------- */
 .container {
@@ -80,7 +84,7 @@ a:hover { text-decoration: underline; }
 
 .avatar {
   display: block; width: 190px; height: 190px; margin: 0 auto;
-  border-radius: 50%; object-fit: cover;
+  object-fit: cover;
 }
 .identity { text-align: center; margin: 14px 0 18px; }
 .identity p { margin: 0; }
