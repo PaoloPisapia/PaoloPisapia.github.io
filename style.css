@@ -94,8 +94,6 @@ a:hover { text-decoration: underline; }
 .contact li { margin-bottom: 7px; white-space: nowrap; }
 .contact i { color: var(--muted); margin-right: 6px; }
 
-/* email: stored reversed, displayed the right way round */
-.rtl { unicode-bidi: bidi-override; direction: rtl; }
 
 /* ---------- content ---------- */
 h2 {
